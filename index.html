@@ -20,7 +20,7 @@
             </a>
 
             <!-- Center: Desktop Navigation Links (hidden on mobile/tablet) -->
-            <div class="hidden lg:flex items-center gap-8 text-[16px] font-medium text-gray-700">   
+            <div class="hidden xl:flex items-center gap-8 text-[16px] font-medium text-gray-700">   
                 <a href="#home" class="text-[#4356D6] transition-colors">Home</a>
                 <a href="#about-us" class="hover:text-[#4356D6] transition-colors">About Us</a>
                 <a href="#our-services" class="hover:text-[#4356D6] transition-colors">Our Services</a>
@@ -32,7 +32,7 @@
             <!-- Right: Contact Us Button + Hamburger Icon -->
             <div class="flex items-center gap-3">
                 <!-- Contact Us Button (Hidden on phone, visible on tablet and desktop) -->
-                <a href="#contact" class="hidden sm:flex group border border-[#4356D6] bg-[#4356D6] hover:bg-white text-white hover:text-[#4356D6] gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 items-center rounded-lg text-sm sm:text-base font-medium transition-all duration-300">
+                <a href="#contact" class="hidden sm:flex group border border-[#4356D6] bg-[#4356D6] hover:bg-white text-white hover:text-[#4356D6] gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 items-center rounded-xl text-sm sm:text-base font-medium transition-all duration-300">
                     <svg class="w-4 h-4 text-white group-hover:text-[#4356D6] transition-colors" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
                     </svg>
@@ -40,7 +40,7 @@
                 </a>
 
                 <!-- Mobile & Tablet Hamburger Toggle -->
-                <button id="menu-open-btn" class="lg:hidden p-1.5 text-gray-700 hover:text-black focus:outline-none cursor-pointer" aria-label="Open menu">
+                <button id="menu-open-btn" class="xl:hidden p-1.5 text-gray-700 hover:text-black focus:outline-none cursor-pointer" aria-label="Open menu">
                     <img src="./assets/Menu.png" alt="Menu" class="w-6 h-6">
                 </button>
             </div>
@@ -92,24 +92,21 @@
 
         <!-- Drawer Action Button -->
         <div class="pt-6">
-            <a href="#contact" class="mobile-link w-full block text-center border border-[#4356D6] bg-[#4356D6] hover:bg-white text-white hover:text-[#4356D6] py-3 rounded-lg font-medium transition-all duration-300">
+            <a href="#contact" class="mobile-link w-full block text-center border border-[#4356D6] bg-[#4356D6] hover:bg-white text-white hover:text-[#4356D6] py-3 rounded-xl font-medium transition-all duration-300">
                 Contact Us
             </a>
         </div>
     </aside>
 
     <!-- Hero Section -->
-    <section id="home" class="bg-[#FAFBFF] relative overflow-hidden py-10 sm:py-14 lg:py-20">
-        <!-- Floating Chevron Pattern on desktop -->
-        <div class="absolute top-8 left-1/2 -translate-x-1/2 hidden lg:block opacity-70">
-            <img src="./assets/Vector1.png" alt="" class="w-24">
-        </div>
+    <section id="home" class="bg-[#FAFBFF] relative overflow-hidden py-10 sm:py-14 xl:py-20">
+       
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col lg:grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col xl:grid xl:grid-cols-2 gap-8 xl:gap-12 items-center">
             
             <!-- Hero Text Content -->
-            <div class="w-full text-center lg:text-left flex flex-col items-center lg:items-start">
-                <h1 class="text-3xl sm:text-5xl lg:text-[64px] font-bold leading-[1.2] lg:leading-[85px] text-gray-900 tracking-tight">
+            <div class="w-full text-center xl:text-left flex flex-col items-center xl:items-start">
+                <h1 class="text-3xl sm:text-5xl xl:text-[64px] font-bold leading-[1.2] xl:leading-[85px] text-gray-900 tracking-tight">
                     Simplifying 
                     <span class="relative inline-block text-[#4356D6]">
                         Compliance
@@ -118,12 +115,12 @@
                     For <br class="inline">Research Analysts
                 </h1>
 
-                <p class="text-[15px] sm:text-[18px] text-gray-600 leading-[26px] sm:leading-[32px] mt-4 sm:mt-6 max-w-xl lg:max-w-none">
+                <p class="text-[15px] sm:text-[18px] text-gray-600 leading-[26px] sm:leading-[32px] mt-4 sm:mt-6 max-w-xl xl:max-w-none">
                     Stay Focused On Your Insights—We'll Handle The Compliance. Our Expert Solutions Ensure Your Research Practices Meet Every Regulatory Requirement With Confidence And Ease
                 </p>
 
                 <!-- Checklist (centered block with left-aligned text on mobile/tablet) -->
-                <div class="w-full flex justify-center lg:justify-start pt-6">
+                <div class="w-full flex justify-center xl:justify-start pt-6">
                     <ul class="space-y-3 sm:space-y-3.5 text-gray-800 font-medium text-[15px] sm:text-[18px] text-left">
                         <li class="flex items-start sm:items-center gap-3">
                             <img src="./assets/check-sign.png" alt="" class="w-5 h-5 flex-shrink-0 mt-0.5 sm:mt-0">
@@ -141,53 +138,55 @@
                 </div>
 
                 <!-- CTA Buttons: stacked full-width on mobile, side-by-side on tablet/desktop -->
-                <div class="flex flex-col sm:flex-row gap-3.5 sm:gap-4 items-center justify-center lg:justify-start pt-7 sm:pt-8 w-full max-w-sm sm:max-w-none">
-                    <a href="#about-us" class="w-full sm:w-auto border border-[#4356D6] bg-[#4356D6] hover:bg-transparent text-white hover:text-[#4356D6] px-8 py-3 rounded-lg font-medium transition-all duration-300 shadow-sm text-center">
+                <div class="flex flex-col sm:flex-row gap-3.5 sm:gap-4 items-center justify-center xl:justify-start pt-7 sm:pt-8 w-full max-w-sm sm:max-w-none">
+                    <a href="#about-us" class="w-full sm:w-auto border border-[#4356D6] bg-[#4356D6] hover:bg-transparent text-white hover:text-[#4356D6] px-8 py-3 rounded-xl font-medium transition-all duration-300 shadow-sm text-center">
                         Get Started
                     </a>
-                    <a href="#contact" class="w-full sm:w-auto border border-[#4356D6] bg-transparent hover:bg-[#4356D6] text-[#4356D6] hover:text-white px-7 py-3 rounded-lg font-medium transition-all duration-300 text-center">
+                    <a href="#contact" class="w-full sm:w-auto border border-[#4356D6] bg-transparent hover:bg-[#4356D6] text-[#4356D6] hover:text-white px-7 py-3 rounded-xl font-medium transition-all duration-300 text-center">
                         Book A Consultation
                     </a>
                 </div>
 
-                <!-- Chevron pattern on mobile/tablet placed above illustration -->
-                <div class="w-full max-w-md lg:hidden flex justify-start pt-6">
-                    <img src="./assets/Vector1.png" alt="" class="w-20 opacity-80">
-                </div>
+                
             </div>
 
             <!-- Hero Banner Illustration -->
             <div class="relative w-full flex justify-center items-center">
-                <img src="./assets/Banner Image.png" alt="Compliance illustration with ratings and trusted professionals" class="w-full max-w-md sm:max-w-lg lg:max-w-none h-auto object-contain">
+                <img src="./assets/Banner Image.png" alt="Compliance illustration with ratings and trusted professionals" class="w-full max-w-md sm:max-w-xl xl:max-w-none h-auto object-contain">
             </div>
 
         </div>
     </section>
 
     <!-- Why Compliance Matters Section -->
-    <section id="about-us" class="pt-10 lg:py-0 lg:min-h-[calc(100vh-76px)] lg:flex lg:items-center bg-white relative">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 w-full  md:grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+    <section id="about-us" class="pt-10 pb-12 xl:py-0 xl:min-h-[calc(100vh-76px)] xl:flex xl:items-center bg-white relative  ">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 w-full  md:grid grid-cols-1 xl:grid-cols-2 gap-8 xl:gap-12 items-center">
             
             <!-- Left Side: Heading & Illustration -->
-            <div class="flex flex-col items-center lg:items-start text-center lg:text-left pb-0">
-                <div class="relative max-w-md">
-                    <h2 class="text-2xl sm:text-3xl lg:text-[42px] font-semibold leading-tight lg:leading-[54px] text-gray-900">
-                        Why <span class="text-[#4356D6]">Compliance Matters</span> For Research Analysts
+            <div class="flex flex-col items-center xl:items-start text-center xl:text-left pb-0">
+                <div class="relative md:max-w-md xl:max-w-xl">
+                    <h2 class="text-2xl sm:text-3xl xl:text-[42px] font-semibold leading-tight xl:leading-[54px] text-gray-900">
+                        Why <span class="text-[#4356D6]">Compliance Matters</span> <br class="hidden xl:inline">For Research <span class="relative inline-block">Analysts
+                            <img src="./assets/Vector2.png" alt="" class="hidden xl:block absolute top-6 -right-10 w-9 h-auto">
+                        </span>
                     </h2>
-                    <!-- Vector Arrow -->
-                    <img src="./assets/Vector2.png" alt="" class="hidden lg:block absolute -right-8 top-10 w-7 h-auto">
+                    <p class="text-[14px] sm:text-[16px] text-gray-600 leading-[24px] sm:leading-[28px] pt-6 pb-2 text-center xl:hidden">
+                        In Today's Regulatory Environment, Even A Small Oversight Can Lead To Penalties, Reputational Risks, And Loss Of Client Trust. We Help Research Analysts And Firms Navigate Complex Compliance Requirements So They Can Focus On Delivering High-Quality Research Without Worry.
+                    </p>
+                    <!-- Vector Arrow (Mobile/Tablet: sits in flow above the image) -->
+                     <div class="mt-4 xl:mt-16 relative flex justify-center xl:justify-start">
+                    <img src="./assets/Vector2.png" alt="" class="xl:hidden absolute -top-5 right-0 ml-auto mr-2 w-7 h-auto">
+                     <img src="./assets/Section2-Image.png" alt="Research analyst working in office" class="w-full max-w-xs sm:max-w-sm xl:max-w-[380px] mt-6 h-auto object-contain">
+                     </div>
                 </div>
-
-                <div class="mt-4 lg:mt-6 relative flex justify-center lg:justify-start">
-                    <img src="./assets/Section2-Image.png" alt="Research analyst working in office" class="w-full max-w-xs sm:max-w-sm lg:max-w-[380px] h-auto object-contain">
-                    <!-- Bottom-Left Decorative Chevron -->
-                  
-                </div>
+            </div>
+            <div class=" -ml-4 py-4 w-16 md:w-48 xl:hidden">
+                        <img src="./assets/Vector1.png" alt="" >
             </div>
 
             <!-- Right Side: Description & Feature Cards -->
-            <div class="flex flex-col gap-4 lg:gap-5">
-                <p class="text-[14px] sm:text-[16px] text-gray-600 leading-[24px] sm:leading-[28px] text-center lg:text-left">
+            <div class="flex flex-col gap-4 xl:gap-5 ">
+                <p class="text-[14px] sm:text-[16px] text-gray-600 leading-[24px] sm:leading-[28px] text-center xl:text-left">
                     In Today's Regulatory Environment, Even A Small Oversight Can Lead To Penalties, Reputational Risks, And Loss Of Client Trust. We Help Research Analysts And Firms Navigate Complex Compliance Requirements So They Can Focus On Delivering High-Quality Research Without Worry.
                 </p>
 
@@ -195,7 +194,7 @@
                 <div class="flex flex-col gap-3.5 pt-1">
                     
                     <!-- Card 1 -->
-                    <div class="border border-[#EBF0FE] bg-[#F8FAFF] hover:bg-white hover:border-[#4356D6] rounded-xl p-4 sm:p-4.5 transition-all duration-300 shadow-xs hover:shadow-lg group flex items-start gap-4 cursor-pointer">
+                    <div class="border border-[#EBF0FE] bg-[#F8FAFF] hover:bg-white hover:border-[#4356D6] rounded-xl p-4 sm:p-4.5 transition-all duration-300 shadow-xs hover:shadow-xl group flex items-start gap-4 cursor-pointer">
                         <img src="./assets/Regulatory Clarity.png" alt="Regulatory Clarity" class="w-8 h-8 flex-shrink-0 mt-0.5">
                         <div>
                             <h3 class="text-[17px] sm:text-[19px] font-semibold text-gray-900 group-hover:text-[#4356D6] transition-colors leading-snug">
@@ -208,7 +207,7 @@
                     </div>
 
                     <!-- Card 2 -->
-                    <div class="border border-[#EBF0FE] bg-[#F8FAFF] hover:bg-white hover:border-[#4356D6] rounded-2xl p-4 sm:p-4.5 transition-all duration-300 shadow-xs hover:shadow-lg group flex items-start gap-4 cursor-pointer">
+                    <div class="border border-[#EBF0FE] bg-[#F8FAFF] hover:bg-white hover:border-[#4356D6] rounded-2xl p-4 sm:p-4.5 transition-all duration-300 shadow-xs hover:shadow-xl group flex items-start gap-4 cursor-pointer">
                         <img src="./assets/Hassle-Free Filings Clarity.png" alt="Hassle-Free Filings Clarity" class="w-8 h-8 flex-shrink-0 mt-0.5">
                         <div>
                             <h3 class="text-[17px] sm:text-[19px] font-semibold text-gray-900 group-hover:text-[#4356D6] transition-colors leading-snug">
@@ -221,13 +220,13 @@
                     </div>
 
                     <!-- Card 3 -->
-                    <div class="border border-[#EBF0FE] bg-[#F8FAFF] hover:bg-white hover:border-[#4356D6] rounded-2xl p-4 sm:p-4.5 transition-all duration-300 shadow-xs hover:shadow-lg group flex items-start gap-4 cursor-pointer">
+                    <div class="border border-[#EBF0FE] bg-[#F8FAFF] hover:bg-white hover:border-[#4356D6] rounded-2xl p-4 sm:p-4.5 transition-all duration-300 shadow-xs hover:shadow-xl group flex items-start gap-4 cursor-pointer">
                         <img src="./assets/Risk Protection.png" alt="Risk Protection" class="w-8 h-8 flex-shrink-0 mt-0.5">
                         <div>
                             <h3 class="text-[17px] sm:text-[19px] font-semibold text-gray-900 group-hover:text-[#4356D6] transition-colors leading-normal">
                                 Risk Protection
                             </h3>
-                            <p class="text-[13px] sm:text-[15px] text-gray-600 leading-normal mt-1">
+                            <p class="text-[13px] sm:text-[15px] mb-4 text-gray-600 leading-normal mt-1">
                                 Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.
                             </p>
                         </div>
@@ -238,12 +237,12 @@
 
         </div>
     </section>
-      <div class=" mb-6 hidden lg:block opacity-60 lg:pb-2">
+      <div class=" mb-6 hidden xl:block opacity-60 xl:pb-2">
                         <img src="./assets/Vector1.png" alt="" class="w-32">
                     
                     </div>
 
-    <!-- Anchor Target Placeholders (hidden until content is added) -->
+    <!-- Anchor Target Placeholders  -->
     <div id="our-services"></div>
     <div id="pricing"></div>
     <div id="faq"></div>
